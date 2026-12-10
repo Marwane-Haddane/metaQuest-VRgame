@@ -1,0 +1,21 @@
+{
+  "chunks": [
+    "res://assets/runtime_campus/section_000.scn",
+    "res://assets/runtime_campus/section_001.scn",
+    "res://assets/runtime_campus/section_002.scn",
+    "res://assets/runtime_campus/section_003.scn",
+    "res://assets/runtime_campus/section_004.scn",
+    "res://assets/runtime_campus/section_005.scn",
+    "res://assets/runtime_campus/section_006.scn",
+    "res://assets/runtime_campus/section_007.scn",
+    "res://assets/runtime_campus/section_008.scn",
+    "res://assets/runtime_campus/section_009.scn",
+    "res://assets/runtime_campus/section_010.scn"
+  ],
+  "edition": "auditorium",
+  "removed_nodes": 4961,
+  "source_meshes": 1000,
+  "source_sha256": "8d8565f6ecc8c6a7b72f5044b28f935db79d8efc2646a932a3db8cc796bbe54c",
+  "triangle_shapes": 248,
+  "version": 1
+}

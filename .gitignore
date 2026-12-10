@@ -1,0 +1,11 @@
+/.godot/
+*.log
+**/__pycache__/
+# gdcef (Chromium) browser runtime, copy from ../campus-game/cef_artifacts
+cef_artifacts/
+/output/
+/tmp/
+/android/
+/addons/godotopenxrvendors/
+
+/runtime/Godot.exe
