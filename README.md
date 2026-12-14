@@ -24,7 +24,7 @@ touches the full game.
 
 ## Run
 
-`PLAY.cmd` (the first launch imports assets once, ~30 s). `EDIT.cmd` opens the editor.
+Install Godot 4.3 to edit or run from source. `EDIT.cmd` and `PLAY.cmd` use `runtime/Godot.exe` if present, then the sibling `../campus-game/runtime/Godot.exe`, the `GODOT4` environment variable, or `godot.exe` on `PATH`. Set `GODOT4` to the installed Godot 4.3 executable if it is not on `PATH`. `PLAY.cmd` imports assets on first launch (~30 s).
 
 The browser needs `cef_artifacts/` (gdcef 0.17, ~330 MB, git-ignored). Copy it from
 `../campus-game/cef_artifacts` if it is missing; without it the browser falls back
